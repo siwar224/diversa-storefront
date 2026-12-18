@@ -1,0 +1,221 @@
+{
+  "categories": [
+    {
+      "slug": "accessoires",
+      "name": "Accessoires",
+      "description": "Petits objets pratiques et élégants pour accompagner le quotidien.",
+      "imageId": "30000000-0000-4000-8000-0000000000c1"
+    },
+    {
+      "slug": "papeterie",
+      "name": "Papeterie",
+      "description": "Carnets et marque-pages pour noter les idées et garder une trace des beaux jours.",
+      "imageId": "30000000-0000-4000-8000-0000000000c2"
+    },
+    {
+      "slug": "cuisine-table",
+      "name": "Cuisine & table",
+      "description": "Tasses et plateaux pour des pauses douces autour d’un thé ou d’un café.",
+      "imageId": "30000000-0000-4000-8000-0000000000c3"
+    },
+    {
+      "slug": "maison",
+      "name": "Maison",
+      "description": "Bougies et détails chaleureux pour une maison qui respire le calme.",
+      "imageId": "30000000-0000-4000-8000-0000000000c4"
+    }
+  ],
+  "deliveryOptions": [
+    {
+      "id": "40000000-0000-4000-8000-000000000001",
+      "name": "Livraison standard (fictive)",
+      "feeMillimes": 7000,
+      "enabled": true
+    },
+    {
+      "id": "40000000-0000-4000-8000-000000000002",
+      "name": "Livraison express (fictive)",
+      "feeMillimes": 12000,
+      "enabled": true
+    }
+  ],
+  "products": [
+    {
+      "id": "11111111-1111-4111-8111-111111111101",
+      "slug": "coque-ondes-rose",
+      "name": "Coque Ondes Rose",
+      "description": "Une coque souple aux ondulations délicates, pensée pour protéger votre téléphone avec douceur.\n\nSa finition mate résiste aux traces et s’accorde avec tous les petits moments du quotidien.",
+      "categorySlug": "accessoires",
+      "isFeatured": true,
+      "createdAt": "2026-12-07T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000101",
+          "attributes": { "taille": "standard" },
+          "priceMillimes": 29900,
+          "stockQuantity": 5
+        },
+        {
+          "id": "20000000-0000-4000-8000-000000000102",
+          "attributes": { "taille": "grand format" },
+          "priceMillimes": 34900,
+          "stockQuantity": 0
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000101",
+          "altText": "Coque Ondes Rose posée sur un fond crème"
+        }
+      ]
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111102",
+      "slug": "carnet-fleurs-pressees",
+      "name": "Carnet Fleurs Pressées",
+      "description": "Un carnet à couverture rigide ornée de fleurs séchées, avec des pages ivoire douces au toucher.\n\nFormat pratique à glisser dans un sac pour capturer les idées du moment.",
+      "categorySlug": "papeterie",
+      "isFeatured": true,
+      "createdAt": "2026-12-04T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000201",
+          "attributes": {},
+          "priceMillimes": 24500,
+          "stockQuantity": 8
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000201",
+          "altText": "Carnet Fleurs Pressées fermé, posé sur un tissu rose poudré"
+        },
+        {
+          "id": "30000000-0000-4000-8000-000000000202",
+          "altText": "Détail de la couverture fleurie du carnet"
+        }
+      ]
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111103",
+      "slug": "tasse-matinale",
+      "name": "Tasse Matinale",
+      "description": "Une tasse en grès émaillé au maintien doux, idéale pour le premier thé ou café de la journée.\n\nDisponible en deux teintes tendres qui se marient avec toutes les tables.",
+      "categorySlug": "cuisine-table",
+      "isFeatured": true,
+      "createdAt": "2026-12-05T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000301",
+          "attributes": { "couleur": "crème" },
+          "priceMillimes": 32000,
+          "stockQuantity": 4
+        },
+        {
+          "id": "20000000-0000-4000-8000-000000000302",
+          "attributes": { "couleur": "rose" },
+          "priceMillimes": 32000,
+          "stockQuantity": 2
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000301",
+          "altText": "Tasse Matinale en grès émaillé sur une table claire"
+        }
+      ]
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111104",
+      "slug": "sac-toile-douce",
+      "name": "Sac en Toile Douce",
+      "description": "Un cabas en coton épais, assez grand pour les courses du marché ou un ordinateur portable.\n\nSes anses renforcées et sa teinte naturelle en font un compagnon de tous les jours.",
+      "categorySlug": "accessoires",
+      "isFeatured": true,
+      "createdAt": "2026-12-06T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000401",
+          "attributes": {},
+          "priceMillimes": 69000,
+          "stockQuantity": 3
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000401",
+          "altText": "Sac en toile écru avec anses en coton"
+        }
+      ]
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111105",
+      "slug": "bougie-coton",
+      "name": "Bougie Coton",
+      "description": "Une bougie de cire végétale au parfum de linge propre, coulée à la main dans un pot en verre ambré.\n\nEnviron trente heures de diffusion pour une ambiance paisible.",
+      "categorySlug": "maison",
+      "isFeatured": false,
+      "createdAt": "2026-12-08T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000501",
+          "attributes": {},
+          "priceMillimes": 45000,
+          "stockQuantity": 10
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000501",
+          "altText": "Bougie Coton dans son pot en verre ambré"
+        }
+      ]
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111106",
+      "slug": "plateau-gres",
+      "name": "Plateau en Grès",
+      "description": "Un plateau rectangulaire en grès émaillé, parfait pour servir le café ou présenter quelques douceurs.",
+      "categorySlug": "cuisine-table",
+      "isFeatured": false,
+      "createdAt": "2026-12-09T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000601",
+          "attributes": {},
+          "priceMillimes": 54000,
+          "stockQuantity": 0
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000601",
+          "altText": "Plateau rectangulaire en grès émaillé"
+        }
+      ]
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111107",
+      "slug": "marque-page-laiton",
+      "name": "Marque-page Laiton",
+      "description": "Un fin marque-page en laiton brossé, glissé dans un écrin de papier cristal.",
+      "categorySlug": "papeterie",
+      "isFeatured": false,
+      "createdAt": "2026-12-10T10:00:00.000Z",
+      "variants": [
+        {
+          "id": "20000000-0000-4000-8000-000000000701",
+          "attributes": {},
+          "priceMillimes": 12000,
+          "stockQuantity": 20
+        }
+      ],
+      "images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000701",
+          "altText": "Marque-page en laiton posé sur un livre ouvert"
+        }
+      ]
+    }
+  ]
+}

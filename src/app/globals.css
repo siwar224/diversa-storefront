@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fffdfb;
+  --color-cream: #fbf7f3;
+  --color-powder: #f1dcdb;
+  --color-rose: #d69d9f;
+  --color-accent: #75484b;
+  --color-ink: #392b2b;
+  --color-muted: #786664;
+  --color-line: #e9ded8;
+  --color-danger: #8f2d2d;
+  --color-success: #2f5d46;
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-display font-normal tracking-tight;
+  }
+
+  a:focus-visible, button:focus-visible, main:focus-visible,
+  input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+    @apply outline-2 outline-offset-4 outline-accent;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  .page-width {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .wordmark {
+    @apply inline-flex min-h-11 items-center font-display text-3xl tracking-[0.13em];
+  }
+
+  .nav-link {
+    @apply inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline;
+  }
+
+  .action {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-accent px-5 py-2.5 text-center text-sm font-semibold text-white hover:bg-ink disabled:opacity-60;
+  }
+
+  .action-secondary {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-accent bg-paper px-5 py-2.5 text-center text-sm font-semibold text-accent hover:bg-powder disabled:opacity-60;
+  }
+
+  .action-quiet {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-semibold text-accent underline-offset-4 hover:underline disabled:opacity-60;
+  }
+
+  .page-title {
+    font-size: clamp(2.75rem, 6vw, 5rem);
+    line-height: 1.02;
+  }
+
+  .section-title {
+    font-size: clamp(1.85rem, 4vw, 2.75rem);
+    line-height: 1.1;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold tracking-[0.17em] text-accent uppercase;
+  }
+
+  .surface-card {
+    @apply rounded-3xl border border-line bg-cream;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-ink;
+  }
+
+  .field-input {
+    @apply min-h-11 w-full rounded-2xl border border-line bg-paper px-4 py-2.5 text-base text-ink placeholder:text-muted;
+  }
+
+  .field-input[aria-invalid="true"] {
+    @apply border-danger;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-sm font-medium text-danger;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  .prose-copy p + p {
+    @apply mt-4;
+  }
+}
